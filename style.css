@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #171717;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h2 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin: 0 0 25px;
+}
+
+h3 {
+    margin: 0 0 8px;
+}
+
+.container,
+.menu {
+    width: 92%;
+    max-width: 1070px;
+    margin: 0 auto;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 74px;
+}
+
+.menu > span {
+    color: #aaa;
+    font-size: 28px;
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 42vw;
+    padding: 8vw 0 5vw;
+    background:
+        url("./hero-left.jpg") left bottom / auto 100% no-repeat,
+        url("./hero-right.jpg") right top / auto 100% no-repeat #e8e8e8;
+}
+
+.intro {
+    margin-left: 37.5%;
+}
+
+.intro > p {
+    margin: 0;
+    letter-spacing: 0.35em;
+    font-size: 24px;
+}
+
+.intro h1 {
+    font-size: clamp(52px, 6.25vw, 120px);
+    line-height: 0.95;
+    margin: 10px 0;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin-top: 5vw;
+    font-size: 16px;
+}
+
+.contact h3 {
+    text-transform: uppercase;
+}
+
+.contact p {
+    margin: 0;
+}
+
+.section {
+    padding: 65px 0;
+    text-align: center;
+}
+
+.service-list,
+.sweets-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+
+.service-list {
+    row-gap: 55px;
+    margin-top: 70px;
+}
+
+.service {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 8px 0;
+}
+
+.service img {
+    width: 60px;
+    flex-shrink: 0;
+}
+
+.service p {
+    margin: 0;
+}
+
+.feature {
+    display: grid;
+    grid-template-columns: 43% 57%;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+.feature img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.feature-text {
+    max-width: 740px;
+    padding: 45px 35px 45px 5vw;
+}
+
+.button span {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid;
+    border-radius: 24px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.bread-section {
+    background-color: #efefef;
+}
+
+.bread-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.bread-card {
+    padding: 18px 18px 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.bread-card img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.bread-card h3 {
+    margin-top: 10px;
+    font-size: 15px;
+    text-transform: uppercase;
+}
+
+.bread-card p {
+    max-width: 195px;
+    margin: 14px auto;
+    font-style: italic;
+}
+
+.bread-card span {
+    display: inline-block;
+    margin-top: 6px;
+}
+
+.story-section {
+    background: linear-gradient(#efefef 65%, white 65%);
+}
+
+.story {
+    width: 90%;
+    max-width: 840px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    text-align: left;
+}
+
+.story h2 {
+    max-width: 340px;
+    margin: 25px 0 60px;
+}
+
+.story img {
+    width: 100%;
+}
+
+.story-text {
+    grid-column: 1 / 3;
+}
+
+.sweets {
+    background-color: #223334;
+    background-image: linear-gradient(#0006, #0006), url("./dessert.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.sweets-card {
+    background-color: white;
+    color: #222;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.sweets-card ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.sweets {
+    min-height: 37vw;
+}
+
+.sweets-list {
+    margin: 45px 0 35px;
+}
+
+.sweets-card li {
+    margin-top: 7px;
+}
+
+.menu-icon {
+    font-size: 26px;
+}
+
+.contact span,
+.bread-card span,
+small span {
+    text-decoration: underline;
+}
